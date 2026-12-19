@@ -1,27 +1,33 @@
-## Hi there 👋
+## Руслан Наумченко · AI Product Engineer
 
-## My name is Naumchenko Ruslan 🙋
+**Внедряю ИИ в продажи и операции — от разговора с собственником до работающей системы.**
 
-### I'm a product analyst
+С 2024 года один веду ИИ-направление розничной сети (26 магазинов, сайт, маркетплейсы, соцсети): 10+ систем в продакшне, которыми каждый день пользуются собственник, директор и отделы продаж. Основной инструмент с 2025 года — Claude Code: так один человек делает работу небольшой команды. До ИИ — 10+ лет в продажах и руководстве отделами, поэтому эффект считаю в деньгах.
 
-- 🔭 I am currently working as a product analyst, but open to new opportunities
-- 🥅 2025 Goals: TBD
-- ⚡ How to reach me: [Telegram](https://t.me/naumchenkora), naumchenkora@gmail.com
+### Что я построил
 
-### Data Analyst Tools:  
-SQL, PostgreSQL/Clickhouse, Redash  
-Tableau/DataLens/Superset   
-Python (Pandas, Numpy, Matplotlib, Seaborn, Plotly, SciPy)   
-A/B-test   
-Airflow, ETL  
-  
+| Система | Что делает | Результат |
+|---|---|---|
+| [ИИ-продавец для ВК и Авито](cases/01-ai-seller.md) | Ведёт клиента от первого сообщения до заказа: подбор по остаткам, акции, сделка в CRM, передача оператору | отвечает за секунды и круглосуточно; конверсия на уровне операторов (~20%) |
+| [ИИ-контроль качества продаж](cases/02-ai-sales-qa.md) | Расшифровывает и оценивает каждый звонок и чат по 67 критериям, к 6 утра — разбор дня руководителю | 100% сделок вместо единиц; попытка продажи в диалогах 36% → 60–70% |
+| [Память компании для ИИ-агентов](cases/03-company-memory.md) | Собирает решения планёрок, документы и события бизнеса; на ней работают агенты руководства в Telegram | 450+ решений, 650+ документов — контекст, который раньше терялся |
+| [Аналитика и автоматизация](cases/04-analytics.md) | Дашборды для руководства, автозаказ, сегментация базы, сверка учёта | 8 дашбордов; автозаказ 26 магазинов × 1 300 SKU; повторная покупка 3,5% → 8% |
 
-  
-### Examples of my projects:  
+Код и данные компании закрыты — в кейсах устройство систем, решения и уроки.
 
-| Python | A/B-test | Dashboard | SQL |
-|----------|----------|----------|----------|
-| [Bank](https://github.com/NaumchenkoRA/Portfolio/blob/main/13.%20Анализ%20клиентов%20регионального%20банка/13-2%20Анализ%20клиентов%20регионального%20банка.ipynb)    | [A/B test 1](https://github.com/NaumchenkoRA/Portfolio/blob/main/14.%20Оценка%20корректности%20и%20результатов%20AB%20теста/13-4%20Проект%20по%20АB-тестированию.ipynb)  | [Tableau](https://public.tableau.com/app/profile/ruslan.naumchenko/viz/Projecttableau_16977355941570/Dashboard2?publish=yes)   | [Sample](https://github.com/NaumchenkoRA/Portfolio/blob/main/15.%20Анализ%20базы%20данных%20сервиса%20для%20чтения%20книг%20по%20подписке/13-5%20SQL.ipynb)  |
-| [Catering](https://github.com/NaumchenkoRA/Portfolio/blob/main/11.%20Исследования%20рынка%20общепита%20в%20Москве%20для%20принятия%20решения%20об%20открытии%20нового%20заведения/11%20Исследование%20рынка%20заведений%20общественного%20питания%20Москвы.ipynb)   | [A/B test 2](https://github.com/NaumchenkoRA/Portfolio/blob/main/09.%20Проверка%20гипотез%20по%20увеличению%20выручки%20в%20интернет-магазине%20—%20оценить%20результаты%20AB%20теста/09%20Проверка%20гипотез%20для%20увеличения%20выручки%20крупного%20интернет-магазина.ipynb)      | [Datalens](https://datalens.yandex/0ajgy6vgry2wo?tab=kX&state=613392b687)         | [Tasks](https://github.com/NaumchenkoRA/Portfolio/blob/main/08.%20Анализ%20сервиса%20вопросов%20и%20ответов%20по%20программированию/sql_advanced.sql)  |
+### Стек
 
-### More projects in the repository: [Portfolio](https://github.com/NaumchenkoRA/Portfolio)
+**ИИ:** LLM API (Claude, OpenAI, DeepSeek), ИИ-агенты, RAG (pgvector, гибридный поиск, реранкер), MCP, оценка качества LLM (LLM-судья, симулятор диалогов, replay), Whisper
+**Разработка:** Claude Code, Python, FastAPI, PostgreSQL, Docker, Linux, Git, автотесты
+**Данные:** SQL, A/B-тесты, когортный и RFM-анализ, дашборды, юнит-экономика
+**Бизнес-системы:** Битрикс24, amoCRM, Roistat, 1С
+
+### Ранние проекты (аналитика данных, 2023–2024)
+
+- [Portfolio](https://github.com/NaumchenkoRA/Portfolio) — 15 исследований: A/B-тесты, когорты и юнит-экономика, SQL, дашборды в Tableau
+- [Анализ ДТП](https://github.com/NaumchenkoRA/Pet-ANALYSIS-OF-ROAD-ACCIDENTS) — исследование открытых данных «Карты ДТП», проверка гипотез
+- [Контроль объектов недвижимости Москвы](https://github.com/NaumchenkoRA/Pet-CONTROL-OF-REAL-ESTATE-OBJECTS) — дашборд в DataLens по открытым данным
+
+**Сертификаты:** ШАД Яндекса — AI Analytics Week (2026) · Karpov.Courses — «Симулятор аналитика» (2024) · Яндекс Практикум — «Аналитик данных» (2023)
+
+**Связь:** [Telegram](https://t.me/naumchenkora)
