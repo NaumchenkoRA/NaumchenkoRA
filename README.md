@@ -29,6 +29,6 @@
 - [Учебные проекты Яндекс Практикума](https://github.com/NaumchenkoRA/Portfolio) — 15 исследований: A/B-тесты, когорты и юнит-экономика, SQL, дашборды в Tableau
 - [Контроль объектов недвижимости Москвы](https://github.com/NaumchenkoRA/Pet-CONTROL-OF-REAL-ESTATE-OBJECTS) — дашборд в DataLens по открытым данным
 
-**Сертификаты:** ШАД Яндекса — AI Analytics Week (2026) · Karpov.Courses — «Симулятор аналитика» (2025, [кейсы: A/B-тест и окупаемость рекламы](https://github.com/NaumchenkoRA/Analyst)) · Яндекс Практикум — «Аналитик данных» (2023)
+**Сертификаты:** ШАД Яндекса — AI Analytics Week (2026) · Karpov.Courses — «Симулятор аналитика» (2025, [кейсы: A/B-тест и окупаемость рекламы](https://github.com/NaumchenkoRA/product-analytics-cases)) · Яндекс Практикум — «Аналитик данных» (2023)
 
 **Связь:** [Telegram](https://t.me/naumchenkora) · [naumchenkora@gmail.com](mailto:naumchenkora@gmail.com)
