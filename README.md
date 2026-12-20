@@ -17,9 +17,13 @@
 
 Код и данные компании закрыты — в кейсах устройство систем, решения и уроки.
 
+### Как я работаю с ИИ-агентами
+
+[claude-code-playbook](https://github.com/NaumchenkoRA/claude-code-playbook) — мой метод в Claude Code: агент ведёт дневник проекта, навыки дообучаются после каждого прогона; плюс навыки для проверки LLM-ботов, чистки интерфейсов и страховка от опасных команд на проде.
+
 ### Стек
 
-**ИИ:** LLM API (Claude, OpenAI, DeepSeek, Gemini), ИИ-агенты (Hermes, свои навыки для агентов), MCP, RAG (pgvector, гибридный поиск, реранкер), модели решений и классификаторы (Jev, дообучение Qwen через Unsloth), оценка качества LLM (LLM-судья, симулятор диалогов, replay), Whisper
+**ИИ:** LLM API (Claude, OpenAI, DeepSeek, Gemini), ИИ-агенты (Hermes, [свои навыки для агентов](https://github.com/NaumchenkoRA/claude-code-playbook)), MCP, RAG (pgvector, гибридный поиск, реранкер), модели решений и классификаторы (Jev, дообучение Qwen через Unsloth), оценка качества LLM (LLM-судья, симулятор диалогов, replay), Whisper
 **Разработка:** Claude Code, Python, FastAPI, PostgreSQL, Docker, Linux, Git, автотесты
 **Данные и ML:** SQL (PostgreSQL, ClickHouse), Python (pandas, scipy), A/B-тесты (t-тест, Манн-Уитни, бутстреп, бакетное преобразование), когортный и RFM-анализ, прогноз спроса, ETL (Airflow, cron), дашборды (DataLens, Superset, Tableau), юнит-экономика
 **Бизнес-системы:** Битрикс24, amoCRM, Roistat, 1С, Jira, Confluence
